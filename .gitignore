@@ -30,3 +30,9 @@ pnpm-debug.log*
 Dockerfile
 .dockerignore
 docker-compose.yml
+
+# CodeGraph local index (machine-specific)
+.codegraph/
+
+# skill registry cache (regenerated locally)
+.atl/.skill-registry.cache.json
