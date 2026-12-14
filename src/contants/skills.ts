@@ -48,6 +48,10 @@ export const SKILLS = [
     logo: 'icon-[devicon--express]'
   },
   {
+    name: 'NestJS',
+    logo: 'icon-[devicon--nestjs]'
+  },
+  {
     name: 'Django',
     logo: 'icon-[devicon--djangorest-wordmark]'
   },
@@ -62,6 +66,10 @@ export const SKILLS = [
   {
     name: 'PostgreSQL',
     logo: 'icon-[devicon--postgresql]'
+  },
+  {
+    name: 'Prisma',
+    logo: 'icon-[devicon--prisma]'
   },
   {
     name: 'Vitest',
