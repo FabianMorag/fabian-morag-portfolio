@@ -1,5 +1,15 @@
 export const PROJECTS = [
   {
+    name: 'Ernestina Silva - Campeonatos de FIFA',
+    img: '/ernestina-silva.webp',
+    description:
+      'Aplicación fullstack para registrar y consultar los campeonatos de FIFA de un grupo de amigos: campeones, fases de grupos, llaves de eliminación directa y estadísticas acumuladas por jugador, con un panel de administración privado. Frontend en React, Vite y Tailwind CSS; API REST en NestJS con Prisma y PostgreSQL. Desplegada en Vercel y Neon.',
+    siteUrl: 'https://ernestina-silva-web.vercel.app/',
+    srcCodeUrl: 'https://github.com/FabianMorag/ernestina-silva',
+    mainBtn: 'Visitar sitio',
+    secBtn: 'Código'
+  },
+  {
     name: 'D2B - Sitio web oficial',
     img: '/d2b.webp',
     description:
