@@ -5,7 +5,7 @@
 #show: rendercv.with(
   name: "Fabián Morag",
   footer: context { [Fabián Morag - Página #str(here().page()) de #str(counter(page).final().first())] },
-  top-note: [ #emph[Última actualización Jul 2026] ],
+  top-note: [ #emph[Última actualización Dic 2026] ],
   locale-catalog-language: "es",
   page-size: "us-letter",
   page-top-margin: 0.7in,
@@ -77,8 +77,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 7,
-    day: 28,
+    month: 12,
+    day: 14,
   ),
 )
 
@@ -97,7 +97,7 @@
 )
 
 
-== perfil profesional
+== Perfil profesional
 
 Ingeniero Civil en Informática con más de cuatro años de experiencia en desarrollo de software y aplicaciones web full-stack. Especializado en construir interfaces React y TypeScript, integrar APIs y trabajar con datos de monitorización, con experiencia complementaria en Python, Django, infraestructura y automatización. Me enfoco en entregar soluciones mantenibles, accesibles y orientadas a las necesidades reales de usuarios y equipos.
 
@@ -238,6 +238,27 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
 
 #regular-entry(
   [
+    #strong[#link("https://ernestina-silva-web.vercel.app")[Ernestina Silva - Campeonatos de FIFA]]
+
+    #summary[Aplicación fullstack para registrar y consultar campeonatos de FIFA entre amigos]
+
+    - Frontend con campeones, fases de grupos, llaves de eliminación directa y estadísticas por jugador (React 19, TypeScript, Vite, Tailwind CSS, SWR)
+
+    - API REST documentada con Swagger, panel de administración con autenticación por sesión y migraciones versionadas (NestJS, Fastify, Prisma, PostgreSQL)
+
+    - Pruebas unitarias y end-to-end con Vitest, y despliegue continuo desde GitHub en Vercel con base de datos en Neon
+
+    - Código disponible en #link("https://github.com/FabianMorag/ernestina-silva")[repositorio en GitHub]
+
+  ],
+  [
+    Oct 2026 – Dic 2026
+
+  ],
+)
+
+#regular-entry(
+  [
     #strong[#link("https://d2b.cl")[D2B - Inteligencia Digital]]
 
     #summary[Sitio web oficial de la empresa consultora D2B]
@@ -259,12 +280,14 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
 
 == Habilidades
 
-#strong[Desarrollo Web:] Alto conocimiento de desarrollo web full-stack. Amplio manejo de tecnologías frontend (React, Next.js, Astro) y backend (Node.js, Django, Express). Experiencia en TypeScript para desarrollo y despliegue de aplicaciones en servidores con Docker, Nginx y servicios cloud
+#strong[Desarrollo Web:] Alto conocimiento de desarrollo web full-stack. Amplio manejo de tecnologías frontend (React, Next.js, Astro) y backend (Node.js, NestJS, Django, Express). Experiencia en TypeScript para desarrollo y despliegue de aplicaciones en servidores con Docker, Nginx y servicios cloud
 
 #strong[Lenguajes de programación:] HTML, CSS, JavaScript, TypeScript, Python, SQL, GraphQL
 
-#strong[Frameworks:] React, Next.js, Astro, Django, Express.js
+#strong[Frameworks:] React, Next.js, Astro, NestJS, Django, Express.js
 
-#strong[Infraestructura y DevOps:] Docker, Nginx, GCP, Podman, Ansible
+#strong[Bases de datos y ORM:] PostgreSQL, MySQL, SQLite, Prisma
+
+#strong[Infraestructura y DevOps:] Docker, Nginx, GCP, Vercel, Podman, Ansible
 
 #strong[Idiomas:] Inglés (Intermedio-avanzado), Español (Nativo)

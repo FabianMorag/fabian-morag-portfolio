@@ -79,6 +79,16 @@ cv:
           - Actualicé modelos para admitir nuevos atributos requeridos por el cliente. Creé nuevos endpoints para obtener y mostrar los nuevos datos asociados (TypeScript, PostgreSQL, GraphQL)
           - Trabajé con el equipo basado en metodologías ágiles (Scrum, Kanban)
     proyectos:
+      - name: '[Ernestina Silva - Campeonatos de FIFA](https://ernestina-silva-web.vercel.app)'
+        date:
+        start_date: 2026-10
+        end_date: 2026-12
+        summary: Aplicación fullstack para registrar y consultar campeonatos de FIFA entre amigos
+        highlights:
+          - Frontend con campeones, fases de grupos, llaves de eliminación directa y estadísticas por jugador (React 19, TypeScript, Vite, Tailwind CSS, SWR)
+          - API REST documentada con Swagger, panel de administración con autenticación por sesión y migraciones versionadas (NestJS, Fastify, Prisma, PostgreSQL)
+          - Pruebas unitarias y end-to-end con Vitest, y despliegue continuo desde GitHub en Vercel con base de datos en Neon
+          - Código disponible en [repositorio en GitHub](https://github.com/FabianMorag/ernestina-silva)
       - name: '[D2B - Inteligencia Digital](https://d2b.cl)'
         date:
         start_date: 2024-02
@@ -91,13 +101,15 @@ cv:
           - Aplicación open-source con [repositorio en GitHub](https://github.com/CRO-D2B/web-d2b-2024)
     habilidades:
       - label: Desarrollo Web
-        details: Alto conocimiento de desarrollo web full-stack. Amplio manejo de tecnologías frontend (React, Next.js, Astro) y backend (Node.js, Django, Express). Experiencia en TypeScript para desarrollo y despliegue de aplicaciones en servidores con Docker, Nginx y servicios cloud
+        details: Alto conocimiento de desarrollo web full-stack. Amplio manejo de tecnologías frontend (React, Next.js, Astro) y backend (Node.js, NestJS, Django, Express). Experiencia en TypeScript para desarrollo y despliegue de aplicaciones en servidores con Docker, Nginx y servicios cloud
       - label: Lenguajes de programación
         details: HTML, CSS, JavaScript, TypeScript, Python, SQL, GraphQL
       - label: Frameworks
-        details: React, Next.js, Astro, Django, Express.js
+        details: React, Next.js, Astro, NestJS, Django, Express.js
+      - label: Bases de datos y ORM
+        details: PostgreSQL, MySQL, SQLite, Prisma
       - label: Infraestructura y DevOps
-        details: Docker, Nginx, GCP, Podman, Ansible
+        details: Docker, Nginx, GCP, Vercel, Podman, Ansible
       - label: Idiomas
         details: Inglés (Intermedio-avanzado), Español (Nativo)
 design:
@@ -121,7 +133,7 @@ design:
 locale:
   language: spanish
 settings:
-  current_date: '2026-07-28'
+  current_date: '2026-12-14'
   render_command:
     design:
     locale:
