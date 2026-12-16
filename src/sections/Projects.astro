@@ -10,7 +10,7 @@ import { PROJECTS } from '@/contants/projects.ts'
         PROJECTS.map(({ name, img, description, siteUrl, srcCodeUrl, mainBtn, secBtn }) => (
           <article class="md:px-6 sm:py-8 pt-8 glass card sm:card-side">
             <figure class="mx-auto w-full max-w-64">
-              <img src={img} alt="Imagen de la aplicación" class="object-contain" />
+              <img src={img} alt={`Vista previa del proyecto ${name}`} class="object-contain" />
             </figure>
             <div class="w-full card-body">
               <h3 class="card-title">{name}</h3>

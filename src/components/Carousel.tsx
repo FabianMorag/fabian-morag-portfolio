@@ -38,6 +38,7 @@ export function Carousel({ children }: { children: React.ReactNode }) {
       <button
         onClick={handleClickLeft}
         ref={leftButtonRef}
+        aria-label="Ver referencias anteriores"
         className="hidden top-1/2 left-0 absolute bg-neutral/75 border-none size-8 md:size-12 -translate-x-1/3 cursor-pointer btn btn-circle btn-neutral"
       >
         ❮
@@ -45,6 +46,7 @@ export function Carousel({ children }: { children: React.ReactNode }) {
       <button
         onClick={handleClickRight}
         ref={rightButtonRef}
+        aria-label="Ver más referencias"
         className="top-1/2 right-0 absolute bg-neutral/75 border-none size-8 md:size-12 translate-x-1/3 cursor-pointer btn btn-circle btn-neutral"
       >
         ❯

@@ -40,7 +40,7 @@ export function ContactForm() {
           name="name"
           type="text"
           className="mb-4 focus:border-accent rounded-2xl outline-none w-full glass input validator"
-          placeholder="Ingresa tu nombre"
+          placeholder="¿Cómo te llamas?"
           required
         />
 
@@ -49,7 +49,7 @@ export function ContactForm() {
           name="email"
           className="mb-4 focus:border-accent rounded-2xl outline-none w-full glass input validator"
           type="email"
-          placeholder="mail@site.com"
+          placeholder="nombre@correo.com"
           required
         />
 
@@ -57,20 +57,20 @@ export function ContactForm() {
         <textarea
           name="message"
           className="mb-4 focus:border-accent rounded-2xl outline-none w-full h-24 glass textarea validator"
-          placeholder="¡Hola mundo!"
+          placeholder="Cuéntame sobre tu proyecto o tu idea"
           required
         />
 
         {data && (
           <div role="alert" className="mx-auto mb-4 rounded-2xl w-fit alert alert-success">
             <span className="size-4 icon-[ix--success]"></span>
-            <span>Tu mensaje ha sido enviado!</span>
+            <span>¡Gracias! Tu mensaje fue enviado.</span>
           </div>
         )}
         {error && (
           <div role="alert" className="mx-auto mb-4 rounded-2xl w-fit alert alert-error">
             <span className="size-4 icon-[ix--error]"></span>
-            <span>Error al enviar el mensaje</span>
+            <span>No se pudo enviar el mensaje. Inténtalo de nuevo o escríbeme por correo.</span>
           </div>
         )}
 
@@ -79,7 +79,7 @@ export function ContactForm() {
         </button>
 
         <div>
-          <p className="block label">O escribeme al correo</p>
+          <p className="block label">O escríbeme directamente a</p>
 
           <button type="button" onClick={copyToClipboard} className="group relative p-0 w-fit btn btn-link">
             <span className="flex items-center gap-1 font-semibold">

@@ -36,7 +36,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
       { name: 'Node.js', logo: 'icon-[devicon--nodejs]' },
       { name: 'NestJS', logo: 'icon-[devicon--nestjs]' },
       { name: 'Express.js', logo: 'icon-[simple-icons--express]' },
-      { name: 'Django', logo: 'icon-[devicon-plain--django]' }
+      { name: 'Django', logo: 'icon-[devicon-plain--django]' },
+      { name: 'Django REST', logo: 'icon-[devicon-plain--djangorest]' }
     ]
   },
   {
@@ -56,8 +57,12 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ]
   },
   {
-    title: 'Infraestructura y herramientas',
+    title: 'DevOps e infraestructura',
     skills: [
+      { name: 'Docker', logo: 'icon-[devicon--docker]' },
+      { name: 'Ansible', logo: 'icon-[simple-icons--ansible]' },
+      { name: 'Linux', logo: 'icon-[simple-icons--linux]' },
+      { name: 'Bash', logo: 'icon-[simple-icons--gnubash]' },
       { name: 'Google Cloud', logo: 'icon-[devicon--googlecloud]' },
       { name: 'Nginx', logo: 'icon-[logos--nginx]' },
       { name: 'Git', logo: 'icon-[devicon--git]' }
