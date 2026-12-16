@@ -5,6 +5,8 @@ import { Image } from 'astro:assets'
 import Header from '@/components/Header.astro'
 import Footer from '@/components/Footer.astro'
 import backgroundImage from '@assets/bg.svg'
+import portrait from '@assets/fabian-morag.webp'
+import { SKILL_GROUPS } from '@/contants/skills.ts'
 
 interface Props {
   title: string
@@ -14,6 +16,23 @@ interface Props {
 const canonicalURL = new URL(Astro.url.pathname, Astro.site)
 
 const { title, description } = Astro.props
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Fabián Morag',
+  url: 'https://fabianmorag.com/',
+  image: new URL(portrait.src, Astro.site).href,
+  description,
+  jobTitle: 'Ingeniero de software full-stack',
+  email: 'contacto@fabianmorag.com',
+  address: { '@type': 'PostalAddress', addressLocality: 'Valdivia', addressCountry: 'CL' },
+  worksFor: { '@type': 'Organization', name: 'Innovex SPA' },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universidad Austral de Chile' },
+  knowsLanguage: ['es', 'en'],
+  knowsAbout: SKILL_GROUPS.flatMap(({ skills }) => skills.map(({ name }) => name)),
+  sameAs: ['https://github.com/FabianMorag', 'https://www.linkedin.com/in/fabian-morag/']
+}
 ---
 
 <!doctype html>
@@ -30,30 +49,11 @@ const { title, description } = Astro.props
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="robots" content="index,follow" />
 
-    <script is:inline type="application/ld+json">
-      {
-        "@context": "https://schema.org/",
-        "@type": "Person",
-        "name": "Fabián Morag",
-        "url": "https://fabianmorag.com/",
-        "image": "https://fabianmorag.com/fabian-morag.webp",
-        "sameAs": ["https://github.com/FabianMorag", "https://www.linkedin.com/in/fabi%C3%A1n-morag-b92376241/"],
-        "jobTitle": "Software Engineer, Web Developer, Software Developer",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Innovex Spa"
-        }
-      }
-    </script>
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(personSchema)} />
   </head>
 
   <body>
-    <Image
-      src={backgroundImage}
-      alt="Background Image"
-      class="-z-10 fixed opacity-75 w-full h-full object-cover"
-      loading="eager"
-    />
+    <Image src={backgroundImage} alt="" class="-z-10 fixed opacity-75 w-full h-full object-cover" loading="eager" />
     <Header />
     <slot />
     <Footer />
