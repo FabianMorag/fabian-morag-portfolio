@@ -23,7 +23,7 @@
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
   typography-line-spacing: 0.6em,
-  typography-alignment: "justified",
+  typography-alignment: "justified-with-no-hyphenation",
   typography-date-and-location-column-alignment: right,
   typography-font-family-body: "Source Sans 3",
   typography-font-family-name: "Source Sans 3",
@@ -78,14 +78,14 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 14,
+    day: 16,
   ),
 )
 
 
 = Fabián Morag
 
-  #headline([Ingeniero de software | Frontend y aplicaciones web full-stack])
+  #headline([Ingeniero de software full-stack | Desarrollo web y DevOps])
 
 #connections(
   [#connection-with-icon("location-dot")[Valdivia, Chile]],
@@ -99,13 +99,13 @@
 
 == Perfil profesional
 
-Ingeniero Civil en Informática con más de cuatro años de experiencia en desarrollo de software y aplicaciones web full-stack. Especializado en construir interfaces React y TypeScript, integrar APIs y trabajar con datos de monitorización, con experiencia complementaria en Python, Django, infraestructura y automatización. Me enfoco en entregar soluciones mantenibles, accesibles y orientadas a las necesidades reales de usuarios y equipos.
+Soy ingeniero civil en informática y llevo más de cuatro años creando aplicaciones web. Desarrollo aplicaciones completas: interfaces con React y TypeScript, APIs con Python, Django y Node.js, y la automatización que las lleva a producción con Ansible, Docker y Linux. Hoy trabajo con plataformas de monitorización de sensores para el sector agropecuario. Me gusta entender bien el problema, trabajar cerca de los usuarios y dejar un código que otros puedan mantener.
 
 == Educación
 
 #education-entry(
   [
-    #strong[Universidad Austral de Chile], Ingeniería civil en informática
+    #strong[Universidad Austral de Chile], Ingeniería Civil en Informática
 
     - Titulado con distinción máxima
 
@@ -117,7 +117,7 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
 
   ],
   degree-column: [
-    #strong[Sup]
+    
   ],
 )
 
@@ -127,17 +127,23 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   [
     #strong[Innovex SPA], Ingeniero de desarrollo
 
-    - Desarrollé y modernicé interfaces para plataformas de monitorización del sector agropecuario, incluyendo dashboards de métricas, series temporales y gráficos interactivos (TypeScript, React 18\/19, TanStack Query, uPlot)
+    - Desarrollo y modernizo plataformas web de monitorización de sensores para el sector agropecuario, con dashboards, series temporales y gráficos interactivos (TypeScript, React 18\/19, TanStack Query, uPlot)
 
-    - Implementé funcionalidades de control, configuración y generación de reportes, definiendo estados explícitos de carga, vacío y error para mejorar la experiencia de usuario y la accesibilidad
+    - Creo y mantengo endpoints para consultar y actualizar datos de monitorización, con validación y errores claros de punta a punta (Python, Django, SQLite, Zod)
 
-    - Creé y mantuve endpoints para la extracción y actualización de datos de monitorización, junto con mejoras en contratos de respuesta y manejo de errores HTTP (Python, Django, SQLite, REST API)
+    - Automaticé con Ansible el despliegue de una plataforma completa (backend, frontend y Apache) en distintos tipos de servidores, con validación de versiones, verificación posterior y respaldos programados
 
-    - Validé datos en los límites de servicio y corregí incompatibilidades entre payloads del backend y modelos del frontend, evitando errores silenciosos y reintentos innecesarios en la interfaz (Zod, TanStack Query)
+    - Creé un instalador en Bash para servidores Debian\/Ubuntu que prepara todo el entorno y se puede volver a ejecutar sin perder datos
 
-    - Desarrollé pruebas unitarias y de componentes para funcionalidades críticas y estados de error (Vitest, React Testing Library)
+    - Bajé de 64 a 11 segundos la generación de un reporte con datos de 73 sensores, consultándolos en paralelo (Python, Django)
 
-    - Apliqué principios SOLID, patrones de diseño y criterios de mantenibilidad; documenté APIs y componentes con JSDoc\/TypeDoc y gestioné entornos Linux con Nginx, Apache, Ansible, Podman y Docker
+    - Reduje un 58 \% el bundle principal de una de las aplicaciones, de 1.045 kB a 432 kB, cargando cada ruta solo cuando se necesita (React, Vite)
+
+    - Creé un generador de informes PDF que los envía por correo a los destinatarios de cada centro (Python, Playwright)
+
+    - Cuido que el código sea fácil de mantener: escribo pruebas, aplico principios SOLID y documento lo que construyo (Vitest, React Testing Library, TypeDoc)
+
+    - Mantengo los entornos Linux de pruebas y producción (Nginx, Apache, Podman, Docker)
 
   ],
   [
@@ -152,17 +158,17 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   [
     #strong[Freelance], Ingeniero de software
 
-    - Desarrollé aplicaciones web fullstack privadas y sitios públicos para personas y empresas (Next.js 14, Astro, Tailwind CSS 4, WordPress, GCP, Hostinger, DNS)
+    - Desarrollé aplicaciones web full-stack privadas y sitios públicos para personas y empresas (Next.js 14, Astro, Tailwind CSS 4, WordPress)
 
-    - Tomé requerimientos directamente con clientes
+    - Conversé directamente con cada cliente para entender qué necesitaba y convertirlo en requerimientos concretos
 
-    - Desarrollé sitios con atención al SEO para optimizar sitios en motores de búsqueda
+    - Trabajé el SEO de los sitios para que fueran más fáciles de encontrar en los buscadores
 
-    - Mantuve la infraestructura y creé respaldos para distintas aplicaciones en GCP
+    - Mantuve la infraestructura, los dominios y los respaldos de distintas aplicaciones (GCP, Hostinger, DNS)
 
-    - Refactoricé componentes React y Astro en sitios web públicos
+    - Automaticé los despliegues a producción mediante jobs y webhooks
 
-    - Automaticé despliegues a producción mediante jobs y webhooks
+    - Refactoricé componentes React y Astro de sitios ya publicados
 
   ],
   [
@@ -177,15 +183,15 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   [
     #strong[D2B - Inteligencia Digital], Analista frontend
 
-    - Desarrollé funcionalidades y componentes, vanilla y React, para aplicaciones web comerciales, con atención al UX (JavaScript, TypeScript, React 18, TanStack, SASS)
+    - Desarrollé funcionalidades y componentes para sitios web comerciales, cuidando la experiencia de usuario (JavaScript, TypeScript, React 18, TanStack, Sass)
 
-    - Levanté infraestructura y backend para aplicaciones web (GCP, Node.js, TypeScript, MySQL, PostgreSQL, Next.js 12, Express.js, Directus, Docker, Nginx)
+    - Planifiqué y ejecuté experimentos web y A\/B tests para clientes como VTR Claro y Coopeuch (GA4, ABTasty)
 
-    - Optimicé sitios web mediante herramientas especializadas de análisis y AB test como GA4 o ABTasty
+    - Lideré reuniones con clientes durante más de un año
 
-    - Lideré reuniones con clientes durante más de un año. Planifiqué y ejecuté experimentos web para VTR Claro, Coopeuch, entre otros
+    - Construí el backend y la infraestructura de aplicaciones web (Node.js, Express.js, Next.js 12, MySQL, PostgreSQL, Directus, Docker, Nginx, GCP)
 
-    - Optimicé el SEO de sitios web comerciales de cara a los diferentes motores de búsqueda mediante el manejo de Search console, metadata, archivos sitemap y robots
+    - Mejoré el SEO de sitios comerciales trabajando metadatos, sitemaps y robots.txt, con seguimiento en Google Search Console
 
   ],
   [
@@ -200,11 +206,9 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   [
     #strong[Universidad Austral de Chile], Soporte técnico
 
-    - Corregí vulnerabilidades de seguridad de la aplicación en el servidor (Docker, Nginx)
+    - Corregí vulnerabilidades de seguridad en el servidor de una aplicación (Docker, Nginx)
 
-    - Gestioné respaldos de la base de datos periódicamente (PostgreSQL)
-
-    - Creé la documentación de los procesos de seguridad y respaldo llevados a cabo durante este periodo
+    - Gestioné los respaldos de la base de datos y documenté los procesos (PostgreSQL)
 
   ],
   [
@@ -217,13 +221,13 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
 
 #regular-entry(
   [
-    #strong[Puentes digitales], Ingeniero de software
+    #strong[Puentes Digitales], Ingeniero de software (práctica profesional)
 
-    - Desarrollé componentes e interfaces para proyecto de trayectoria académica para facultad de profesores (Typescript, React 17, Next.js 10, GraphQL)
+    - Desarrollé interfaces para un proyecto de trayectoria académica de una facultad de profesores (TypeScript, React 17, Next.js 10, GraphQL)
 
-    - Actualicé modelos para admitir nuevos atributos requeridos por el cliente. Creé nuevos endpoints para obtener y mostrar los nuevos datos asociados (TypeScript, PostgreSQL, GraphQL)
+    - Amplié los modelos de datos y creé endpoints para mostrar la nueva información que pidió el cliente (TypeScript, PostgreSQL, GraphQL)
 
-    - Trabajé con el equipo basado en metodologías ágiles (Scrum, Kanban)
+    - Trabajé en equipo con metodologías ágiles (Scrum, Kanban)
 
   ],
   [
@@ -240,7 +244,7 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   [
     #strong[#link("https://ernestina-silva-web.vercel.app")[Ernestina Silva - Campeonatos de FIFA]]
 
-    #summary[Aplicación fullstack para registrar y consultar campeonatos de FIFA entre amigos]
+    #summary[Aplicación full-stack con la historia de los campeonatos de FIFA de un grupo de amigos]
 
     - Frontend con campeones, fases de grupos, llaves de eliminación directa y estadísticas por jugador (React 19, TypeScript, Vite, Tailwind CSS, SWR)
 
@@ -261,13 +265,11 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   [
     #strong[#link("https://d2b.cl")[D2B - Inteligencia Digital]]
 
-    #summary[Sitio web oficial de la empresa consultora D2B]
+    #summary[Sitio web oficial de la consultora D2B, de código abierto (#link("https://github.com/CRO-D2B/web-d2b-2024")[repositorio en GitHub])]
 
-    - Aplicación fullstack lanzada a mediados del 2024, actualizando su sitio web anteriormente vanilla
+    - Aplicación full-stack lanzada a mediados de 2024, que reemplazó el sitio anterior hecho sin frameworks
 
-    - Incluye frontend, dos CMS y una base de datos funcionando en conjunto
-
-    - Aplicación open-source con #link("https://github.com/CRO-D2B/web-d2b-2024")[repositorio en GitHub]
+    - Integra el frontend con dos CMS y una base de datos (Astro, React, Tailwind CSS, WordPress, Directus, GCP)
 
   ],
   [
@@ -278,16 +280,22 @@ Ingeniero Civil en Informática con más de cuatro años de experiencia en desar
   ],
 )
 
-== Habilidades
+== Habilidades y certificados
 
-#strong[Desarrollo Web:] Alto conocimiento de desarrollo web full-stack. Amplio manejo de tecnologías frontend (React, Next.js, Astro) y backend (Node.js, NestJS, Django, Express). Experiencia en TypeScript para desarrollo y despliegue de aplicaciones en servidores con Docker, Nginx y servicios cloud
+#strong[Desarrollo web:] Frontend, APIs REST y GraphQL, accesibilidad, SEO y A\/B testing
 
 #strong[Lenguajes de programación:] HTML, CSS, JavaScript, TypeScript, Python, SQL, GraphQL
 
-#strong[Frameworks:] React, Next.js, Astro, NestJS, Django, Express.js
+#strong[Frontend:] React, Next.js, Astro, TanStack Query, Tailwind CSS, Sass, uPlot
+
+#strong[Backend:] Node.js, NestJS, Express.js, Django, Django REST Framework
+
+#strong[Testing:] Vitest, React Testing Library, Django (unittest)
 
 #strong[Bases de datos y ORM:] PostgreSQL, MySQL, SQLite, Prisma
 
-#strong[Infraestructura y DevOps:] Docker, Nginx, GCP, Vercel, Podman, Ansible
+#strong[DevOps e infraestructura:] Ansible, Docker, Podman, Linux, Bash, Nginx, Apache, GCP, Vercel, Git
 
-#strong[Idiomas:] Inglés (Intermedio-avanzado), Español (Nativo)
+#strong[Idiomas:] Español (nativo), inglés (intermedio-avanzado)
+
+#strong[Certificados de Google (2026):] Crash Course on Python, Using Python to Interact with the Operating System, Introduction to Git and GitHub

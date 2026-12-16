@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
 cv:
   name: Fabián Morag
-  headline: Ingeniero de software | Frontend y aplicaciones web full-stack
+  headline: Ingeniero de software full-stack | Desarrollo web y DevOps
   location: Valdivia, Chile
   email: contacto@fabianmorag.com
   phone: '+56994412678'
@@ -14,11 +14,10 @@ cv:
   custom_connections:
   sections:
     Perfil profesional:
-      - Ingeniero Civil en Informática con más de cuatro años de experiencia en desarrollo de software y aplicaciones web full-stack. Especializado en construir interfaces React y TypeScript, integrar APIs y trabajar con datos de monitorización, con experiencia complementaria en Python, Django, infraestructura y automatización. Me enfoco en entregar soluciones mantenibles, accesibles y orientadas a las necesidades reales de usuarios y equipos.
+      - 'Soy ingeniero civil en informática y llevo más de cuatro años creando aplicaciones web. Desarrollo aplicaciones completas: interfaces con React y TypeScript, APIs con Python, Django y Node.js, y la automatización que las lleva a producción con Ansible, Docker y Linux. Hoy trabajo con plataformas de monitorización de sensores para el sector agropecuario. Me gusta entender bien el problema, trabajar cerca de los usuarios y dejar un código que otros puedan mantener.'
     educación:
       - institution: Universidad Austral de Chile
-        area: Ingeniería civil en informática
-        degree: Sup
+        area: Ingeniería Civil en Informática
         start_date: 2017-03
         end_date: 2022-05
         location: Valdivia, Chile
@@ -31,59 +30,61 @@ cv:
         end_date:
         location: Valdivia, Chile
         highlights:
-          - Desarrollé y modernicé interfaces para plataformas de monitorización del sector agropecuario, incluyendo dashboards de métricas, series temporales y gráficos interactivos (TypeScript, React 18/19, TanStack Query, uPlot)
-          - Implementé funcionalidades de control, configuración y generación de reportes, definiendo estados explícitos de carga, vacío y error para mejorar la experiencia de usuario y la accesibilidad
-          - Creé y mantuve endpoints para la extracción y actualización de datos de monitorización, junto con mejoras en contratos de respuesta y manejo de errores HTTP (Python, Django, SQLite, REST API)
-          - Validé datos en los límites de servicio y corregí incompatibilidades entre payloads del backend y modelos del frontend, evitando errores silenciosos y reintentos innecesarios en la interfaz (Zod, TanStack Query)
-          - Desarrollé pruebas unitarias y de componentes para funcionalidades críticas y estados de error (Vitest, React Testing Library)
-          - Apliqué principios SOLID, patrones de diseño y criterios de mantenibilidad; documenté APIs y componentes con JSDoc/TypeDoc y gestioné entornos Linux con Nginx, Apache, Ansible, Podman y Docker
+          - 'Desarrollo y modernizo plataformas web de monitorización de sensores para el sector agropecuario, con dashboards, series temporales y gráficos interactivos (TypeScript, React 18/19, TanStack Query, uPlot)'
+          - 'Creo y mantengo endpoints para consultar y actualizar datos de monitorización, con validación y errores claros de punta a punta (Python, Django, SQLite, Zod)'
+          - 'Automaticé con Ansible el despliegue de una plataforma completa (backend, frontend y Apache) en distintos tipos de servidores, con validación de versiones, verificación posterior y respaldos programados'
+          - 'Creé un instalador en Bash para servidores Debian/Ubuntu que prepara todo el entorno y se puede volver a ejecutar sin perder datos'
+          - 'Bajé de 64 a 11 segundos la generación de un reporte con datos de 73 sensores, consultándolos en paralelo (Python, Django)'
+          - 'Reduje un 58 % el bundle principal de una de las aplicaciones, de 1.045 kB a 432 kB, cargando cada ruta solo cuando se necesita (React, Vite)'
+          - 'Creé un generador de informes PDF que los envía por correo a los destinatarios de cada centro (Python, Playwright)'
+          - 'Cuido que el código sea fácil de mantener: escribo pruebas, aplico principios SOLID y documento lo que construyo (Vitest, React Testing Library, TypeDoc)'
+          - 'Mantengo los entornos Linux de pruebas y producción (Nginx, Apache, Podman, Docker)'
       - company: Freelance
         position: Ingeniero de software
         start_date: 2024-11
         end_date: 2025-09
         location: Valdivia, Chile
         highlights:
-          - Desarrollé aplicaciones web fullstack privadas y sitios públicos para personas y empresas (Next.js 14, Astro, Tailwind CSS 4, WordPress, GCP, Hostinger, DNS)
-          - Tomé requerimientos directamente con clientes
-          - Desarrollé sitios con atención al SEO para optimizar sitios en motores de búsqueda
-          - Mantuve la infraestructura y creé respaldos para distintas aplicaciones en GCP
-          - Refactoricé componentes React y Astro en sitios web públicos
-          - Automaticé despliegues a producción mediante jobs y webhooks
+          - Desarrollé aplicaciones web full-stack privadas y sitios públicos para personas y empresas (Next.js 14, Astro, Tailwind CSS 4, WordPress)
+          - Conversé directamente con cada cliente para entender qué necesitaba y convertirlo en requerimientos concretos
+          - Trabajé el SEO de los sitios para que fueran más fáciles de encontrar en los buscadores
+          - Mantuve la infraestructura, los dominios y los respaldos de distintas aplicaciones (GCP, Hostinger, DNS)
+          - Automaticé los despliegues a producción mediante jobs y webhooks
+          - Refactoricé componentes React y Astro de sitios ya publicados
       - company: D2B - Inteligencia Digital
         position: Analista frontend
         start_date: 2022-07
         end_date: 2024-09
         location: Valdivia, Chile
         highlights:
-          - Desarrollé funcionalidades y componentes, vanilla y React, para aplicaciones web comerciales, con atención al UX (JavaScript, TypeScript, React 18, TanStack, SASS)
-          - Levanté infraestructura y backend para aplicaciones web (GCP, Node.js, TypeScript, MySQL, PostgreSQL, Next.js 12, Express.js, Directus, Docker, Nginx)
-          - Optimicé sitios web mediante herramientas especializadas de análisis y AB test como GA4 o ABTasty
-          - Lideré reuniones con clientes durante más de un año. Planifiqué y ejecuté experimentos web para VTR Claro, Coopeuch, entre otros
-          - Optimicé el SEO de sitios web comerciales de cara a los diferentes motores de búsqueda mediante el manejo de Search console, metadata, archivos sitemap y robots
+          - Desarrollé funcionalidades y componentes para sitios web comerciales, cuidando la experiencia de usuario (JavaScript, TypeScript, React 18, TanStack, Sass)
+          - Planifiqué y ejecuté experimentos web y A/B tests para clientes como VTR Claro y Coopeuch (GA4, ABTasty)
+          - Lideré reuniones con clientes durante más de un año
+          - Construí el backend y la infraestructura de aplicaciones web (Node.js, Express.js, Next.js 12, MySQL, PostgreSQL, Directus, Docker, Nginx, GCP)
+          - Mejoré el SEO de sitios comerciales trabajando metadatos, sitemaps y robots.txt, con seguimiento en Google Search Console
       - company: Universidad Austral de Chile
         position: Soporte técnico
         start_date: 2021-05
         end_date: 2021-11
         location: Valdivia, Chile
         highlights:
-          - Corregí vulnerabilidades de seguridad de la aplicación en el servidor (Docker, Nginx)
-          - Gestioné respaldos de la base de datos periódicamente (PostgreSQL)
-          - Creé la documentación de los procesos de seguridad y respaldo llevados a cabo durante este periodo
-      - company: Puentes digitales
-        position: Ingeniero de software
+          - Corregí vulnerabilidades de seguridad en el servidor de una aplicación (Docker, Nginx)
+          - Gestioné los respaldos de la base de datos y documenté los procesos (PostgreSQL)
+      - company: Puentes Digitales
+        position: Ingeniero de software (práctica profesional)
         start_date: 2021-01
         end_date: 2021-03
         location: Valdivia, Chile
         highlights:
-          - Desarrollé componentes e interfaces para proyecto de trayectoria académica para facultad de profesores (Typescript, React 17, Next.js 10, GraphQL)
-          - Actualicé modelos para admitir nuevos atributos requeridos por el cliente. Creé nuevos endpoints para obtener y mostrar los nuevos datos asociados (TypeScript, PostgreSQL, GraphQL)
-          - Trabajé con el equipo basado en metodologías ágiles (Scrum, Kanban)
+          - Desarrollé interfaces para un proyecto de trayectoria académica de una facultad de profesores (TypeScript, React 17, Next.js 10, GraphQL)
+          - Amplié los modelos de datos y creé endpoints para mostrar la nueva información que pidió el cliente (TypeScript, PostgreSQL, GraphQL)
+          - Trabajé en equipo con metodologías ágiles (Scrum, Kanban)
     proyectos:
       - name: '[Ernestina Silva - Campeonatos de FIFA](https://ernestina-silva-web.vercel.app)'
         date:
         start_date: 2026-10
         end_date: 2026-12
-        summary: Aplicación fullstack para registrar y consultar campeonatos de FIFA entre amigos
+        summary: Aplicación full-stack con la historia de los campeonatos de FIFA de un grupo de amigos
         highlights:
           - Frontend con campeones, fases de grupos, llaves de eliminación directa y estadísticas por jugador (React 19, TypeScript, Vite, Tailwind CSS, SWR)
           - API REST documentada con Swagger, panel de administración con autenticación por sesión y migraciones versionadas (NestJS, Fastify, Prisma, PostgreSQL)
@@ -94,24 +95,29 @@ cv:
         start_date: 2024-02
         end_date: 2024-06
         location: Valdivia, Chile
-        summary: Sitio web oficial de la empresa consultora D2B
+        summary: Sitio web oficial de la consultora D2B, de código abierto ([repositorio en GitHub](https://github.com/CRO-D2B/web-d2b-2024))
         highlights:
-          - Aplicación fullstack lanzada a mediados del 2024, actualizando su sitio web anteriormente vanilla
-          - Incluye frontend, dos CMS y una base de datos funcionando en conjunto
-          - Aplicación open-source con [repositorio en GitHub](https://github.com/CRO-D2B/web-d2b-2024)
-    habilidades:
-      - label: Desarrollo Web
-        details: Alto conocimiento de desarrollo web full-stack. Amplio manejo de tecnologías frontend (React, Next.js, Astro) y backend (Node.js, NestJS, Django, Express). Experiencia en TypeScript para desarrollo y despliegue de aplicaciones en servidores con Docker, Nginx y servicios cloud
+          - Aplicación full-stack lanzada a mediados de 2024, que reemplazó el sitio anterior hecho sin frameworks
+          - Integra el frontend con dos CMS y una base de datos (Astro, React, Tailwind CSS, WordPress, Directus, GCP)
+    Habilidades y certificados:
+      - label: Desarrollo web
+        details: Frontend, APIs REST y GraphQL, accesibilidad, SEO y A/B testing
       - label: Lenguajes de programación
         details: HTML, CSS, JavaScript, TypeScript, Python, SQL, GraphQL
-      - label: Frameworks
-        details: React, Next.js, Astro, NestJS, Django, Express.js
+      - label: Frontend
+        details: React, Next.js, Astro, TanStack Query, Tailwind CSS, Sass, uPlot
+      - label: Backend
+        details: Node.js, NestJS, Express.js, Django, Django REST Framework
+      - label: Testing
+        details: Vitest, React Testing Library, Django (unittest)
       - label: Bases de datos y ORM
         details: PostgreSQL, MySQL, SQLite, Prisma
-      - label: Infraestructura y DevOps
-        details: Docker, Nginx, GCP, Vercel, Podman, Ansible
+      - label: DevOps e infraestructura
+        details: Ansible, Docker, Podman, Linux, Bash, Nginx, Apache, GCP, Vercel, Git
       - label: Idiomas
-        details: Inglés (Intermedio-avanzado), Español (Nativo)
+        details: Español (nativo), inglés (intermedio-avanzado)
+      - label: Certificados de Google (2026)
+        details: Crash Course on Python, Using Python to Interact with the Operating System, Introduction to Git and GitHub
 design:
   theme: classic
   page:
@@ -123,6 +129,8 @@ design:
     headline: rgb(0, 187, 167)
     section_titles: rgb(0, 187, 167)
     name: rgb(0, 187, 167)
+  typography:
+    alignment: justified-with-no-hyphenation
   links:
     show_external_link_icon: true
   header:
@@ -133,7 +141,7 @@ design:
 locale:
   language: spanish
 settings:
-  current_date: '2026-12-14'
+  current_date: '2026-12-16'
   render_command:
     design:
     locale:
